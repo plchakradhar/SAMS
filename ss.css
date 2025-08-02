@@ -1,0 +1,617 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+:root {
+    --darkgrey: #212329;
+    --brightred: #f94230;
+    --white: #fff;
+    --lightred: #f9433dcc;
+    --aqua:aqua;
+}
+
+* {
+    /* background-color: aqua; */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.loginpage_signupbutton{
+    font-size: 20px;
+    text-decoration: none;
+    margin-left: 310px;
+   padding-top: -10px;
+}
+
+
+/*navbar*/
+                .nav-container {
+                    width: 100%;
+                    background-color: var(--darkgrey);
+                }
+                .navbar{
+                    display: grid;
+                    grid-template-columns: 0.2fr auto 1fr;
+                    align-items:center;
+                    height: 4.6875em;
+                    width: 95%;
+                    max-width: 1720px;
+                    margin: 0 auto;
+                    /* padding-right:10px ; */
+                }
+                .navbar-logo{
+                    
+                    color: var(--white);
+                    justify-self: start;
+                    margin-left: 20px;
+                }
+                .navbar-logo{
+                    cursor: pointer;
+                }
+                .nav-menu {
+                    display: flex;
+                    grid-template-columns: repeat(6, auto);
+                    text-align: center;
+                    /* width: 30%; */
+                    list-style: none;
+                    justify-self: end;
+                    color: none;
+                }
+                .nav-links{
+                    color:white;
+                    text-decoration: none;
+                    margin-left: 20px;/**********/
+                }
+                .nav-links:hover{
+                    /* color: var(--brightred); */
+                    color:    var(--aqua);
+                    transition:all 0.2s ease-out;
+                }
+                .nav-links-btn{
+                    /* background-color:var(--brightred); */
+                    background-color: var(--aqua);
+                    color: rgb(0, 0, 0);
+                    padding: 6px 16px;
+                    border-radius: 5px;
+                    border: #f94230;
+                } 
+                .nav-links-btn:hover{
+                    background-color: transparent;
+                    color: var(--white);
+                    padding: 5px 15px;
+                    border-radius: 5px;
+                    /* border: solid 1px var(--brightred); */
+                    border: solid 1px var(--aqua);
+                    transition: all 0.3s ease-out;
+                }
+                .menu-toggle .bar{
+                    width: 25px;
+                    height: 3px;
+                    margin: 5px auto;
+                    transition: all 0.2s ease-in-out;
+                    background: var(--white);
+                }
+                /* media screen */
+                @media screen and (max-width:768px) 
+                {
+                    .password-toggle{
+                        display: none;
+                    }
+                .nav-container{
+                    position:relative;
+                    /* overflow: hidden; */
+                }
+                .nav-menu{
+                    display: grid;
+                    grid-template-columns: auto;
+                    /* background: var(--brightred); */
+                    background: var(--aqua);
+                    width: 100%;
+                    margin: 0;
+                    position:absolute;
+                    top: 80px;
+                    left: -100%;
+                    opacity: 0;
+                    transition: all 0.3s ease;        
+                }
+                #navbar-logo{
+                    margin-left: 20px;
+                }
+                .nav-menu.active{
+                    background: var(--darkgrey);
+                    left: 0;
+                    opacity: 1;
+                    transition: all 0.5s ease;
+                }
+                .nav-links{
+                    color: white;
+                    text-align: center;
+                    font-size: larger;
+                    /* color: #040404; */
+                        line-height: 50px; /*height when @media scrren moves  */
+                    width:100%;
+                    display: table;
+                    margin-left: 0%;
+                    }
+                .nav-links:hover{
+                    /* background-color: var(--brightred); */
+                    background-color: var(--aqua);
+                    color: var(--white);
+                    transition: all 0.4s ease-out;
+
+                }
+                .nav-bar{
+                    width: 100%;
+                }
+                .nav-links-btn{
+                    position: relative;
+                    border: none;
+                    padding: 0;
+                    border-radius: 0;
+                    background-color: var(--darkgrey);
+                    /* width: 100%; */
+                    color: var(--white);
+                    transition: all 0.4s ease-out;
+                    /* background: transparent;
+                    backdrop-filter: blur(10px); */
+
+                }
+                .nav-links-btn:hover{
+                    border: none;
+                    padding: 0;
+                    border-radius: 0;
+                    
+                    /* background-color: var(--brightred); */
+                    background-color: var(--aqua);
+                    color: var(--white);
+                    transition: all 0.4s ease-out;
+                }
+                #mobile-menu{
+                    position: absolute;
+                    top:20%;
+                    
+                    right: 5%;
+                    transform: translate(5%,20%);
+                }
+                .menu-toggle .bar{
+                    display: block;
+                    cursor: pointer;
+                }
+                .menu-toggle:hover{
+                    cursor: pointer;
+
+                }
+                #mobile-menu.is-active .bar:nth-child(2){
+                    opacity:0;
+                }
+                #mobile-menu.is-active .bar:nth-child(1){
+                    transform: translateY(8px) rotate(45deg);
+                }
+                #mobile-menu.is-active .bar:nth-child(3){
+                    transform: translateY(-8px) rotate(-45deg);
+                }/**/
+                }
+/*media screen close*/
+/*navbar complete*/
+body{
+    background-image: url('image1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #ffffff;
+    width: auto;
+    min-height: 100vh;
+}
+.login-container form .error-msg{
+    margin:10px 0;
+   display: block;
+   background: rgb(220, 33, 20);
+   color:#fff;
+   border-radius: 5px;
+   font-size: 20px;
+   padding:10px;
+}
+.login-container {
+    /* display: flex; */
+    /* flex-direction: column; */
+    color: #0b0000;
+    width: auto; /* Adjust the width as needed */
+    margin-top: 50px;
+    margin-left: 60%;
+    margin-bottom: 5000px;
+    /* margin-right: 250px; */
+    margin-right: 13%;
+    /* margin-bottom: 50%; */
+    /* padding: -200px; */
+    height: auto;
+    /* height: 400px;
+    width:350px; */
+
+    border: 4px solid #000000; /* Border color */
+    border-radius: 20px; /* Border radius for rounded corners */
+    background-color: var(--aqua); /* Background color */
+    box-shadow: 0px 0px 800px rgb(40, 197, 218); /* Box shadow for a subtle effect */
+    background-size: auto;
+    justify-content: center;
+     /* background: transparent; */
+    /* backdrop-filter: blur(30px);*/
+    align-items: center;
+    padding-left: -100px;
+}
+
+.login-container .p{
+    color: #0b0000;
+    font-size: medium;
+}
+
+.input-box {
+    display: flex;
+    width: auto;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+    color: #bd1d1d;
+    /* margin-bottom: 0px; */
+    padding: 5%;
+    padding-left:-10px;
+    padding-right: -10px;
+}
+.input-box input::placeholder{
+    color: #000000;
+    left: 500px;
+}
+
+/* Style for the input fields */
+.login-container .input-box input {
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+    box-sizing: content-box;
+    width: 70%;
+    width: calc(70% ,- 30px);
+    /* padding: 10px; */
+    margin: 0px 0;
+    /* margin-bottom: -10px; */
+    color: #000000;
+    /* padding-left: 20px 4px 20px 20px; */
+    /* color: #ef3c05; */
+    border: 2px solid #000000;
+    border-radius: 30px;
+    /*padding-left: 40px;  Adjusted padding to accommodate the icon */
+    box-sizing: border-box;
+    
+}
+.input-box input::placeholder:hover {
+    color: rgb(255, 0, 0);  
+    left: 500px;
+} 
+.login-container .input-box input:hover {
+    color: #060606;
+    border:2pxsolid #38eb62;
+    background-color: #fedfdf;
+    box-sizing: border-box;
+    /* display: flex; */
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+}
+/* Style for the icon in input fields */
+.input-box label i {
+    margin-right: 5px;
+}
+input {
+    width: calc(70% - 30px); /* Adjusted width to accommodate the icon */
+    padding: 10px;
+    margin:7px 70px 3px 0px;/*top  right  botton left*/
+    /* position: relative; */
+    box-sizing: border-box;
+    background-color: #ea2525;/*inout box color*/
+    /* background:transparent; 
+    backdrop-filter: blur(900000px);
+     */
+    
+}
+input{
+    background-color:var(--white);
+    border-radius: 50%;
+}
+
+input:hover{
+    color: #060606;
+    /* background-color: #ffffff; */
+    border: #05ef63; 
+}
+
+.button {
+    background-color: #fcc900;
+    color: #f30feb;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 50px;
+}
+
+h1{
+    color: #ef3c05;
+
+}
+h2{
+    color: #ef3c05;
+    display: flex;
+    margin: 2% auto;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+    color: #ff0000;
+    margin-bottom: -50px;
+}
+/* login OR SIGNUP button*/
+.login-container  .btn{
+    display: flex;
+    font-size: 18px;
+    color: #010101;
+    font-weight:530;
+    width: 100px;
+    height: 35px;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+    background-color: #6fd3cb;
+    border:2px solid #020202;
+    width: auto;
+    height: auto;
+    margin: 2% auto;
+    border-radius: 10px;
+    margin-top: -5%;
+
+    padding: 5px 8px;
+    
+    
+}
+.login-container .p{
+    color: #ff0000;
+    font-size: medium;
+    display: flex;
+}
+.login-container .p .ptag{
+    color: #bd1d1d;
+    background-color: #060606;
+}
+.message {
+    color: rgb(0, 0, 255);
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+     align-content: center;
+    margin: 2% auto;
+    margin-top: 0;
+  }
+  
+  .ptag {
+    display: flex;
+    flex-direction: column;
+    
+    color: rgb(0, 255, 0);
+    font-weight: 900;
+    font-size: 20px;
+   /* background-color: #f0f0f0;  Background color for h1 */
+   /* padding: 20px;  Optional: Add padding for better appearance */
+ 
+    -webkit-text-stroke: 0.8px var(--darkgrey); /* For Webkit browsers */
+   /*  text-stroke: 1px #000; Standard property */
+
+
+  }
+.login-container .btn:hover {
+    background-color: #ffffff;  /* Background color on hover */
+    color: rgb(0, 0, 0);  /* Text color on hover */
+    border-color: black;  /* Border color on hover */
+    /* Add any other styles you want to apply on hover */
+}
+/*a missed*/
+
+
+/* Style for the select element */
+.login-container form select {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    box-sizing: content-box;
+    height: 43px;
+    width: 270px;
+    width: calc(70%, -30px);
+    margin: 0px 0px;
+    
+    color: #000000;
+    border: 2px solid black;
+    border-radius: 30px;
+    box-sizing: border-box;
+    background-color: var(--white);
+    /* background-color: #38eb62; */
+    padding-top: 10px;
+    padding-right: 15px;
+}
+
+.login-container .input-box select {
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+    box-sizing: content-box;
+    width: 70%;
+    width: calc(70% ,- 30px);
+    /* padding: 10px; */
+    /* margin: 0px 0;
+    margin-bottom: 0; */
+    color: #000000;
+
+    border: 2px solid #000000;
+    border-radius: 30px;
+    /*padding-left: 40px;  Adjusted padding to accommodate the icon */
+    box-sizing: border-box;
+
+    
+}
+
+
+
+
+
+
+
+
+
+/* Style for the option elements */
+.login-container form select option {
+    background-color: #88ddea;
+    border-radius: 50%;
+}
+
+.login-container form select:hover {
+    color: #060606;
+    border: 2px solid #eb7038;
+    background-color: #87f747;
+    box-sizing: border-box;
+}
+
+.login-container form select option:hover {
+    color: #060606;
+    background-color: #ffffff;
+}
+
+
+
+
+
+
+/* .navbar a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transform-origin:right;
+    transform:scaleX(0);
+    transition: transform 0.3s
+}
+
+
+.navbar a:hover::after{
+    transform: scaleX(1);
+
+} */
+
+
+
+
+
+
+/* Add this CSS to your existing styles or create a new CSS file */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*a missed*/
+
+
+
+
+
+/* .navbar a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transform-origin:right;
+    transform:scaleX(0);
+    transition: transform 0.3s
+}
+
+
+.navbar a:hover::after{
+    transform: scaleX(1);
+
+} */
+
+
+
+
+
+
+/* Add this CSS to your existing styles or create a new CSS file */
+
+/* Style for the password toggle icon */
+/* .input-box .password-toggle {
+    /* position: absolute; */
+    /* display: flex;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #333;
+} */ 
+
+/* Adjust the input padding to accommodate the icon */
+/* .input-box input[type="password"] {
+    padding-right: 30px; /* Space for the toggle icon 
+} */
+
+/* Style for the password toggle icon */
+.password-container .password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #333;
+    z-index: 1; /* Ensure the icon is above other elements */
+}
+
+

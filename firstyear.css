@@ -1,0 +1,302 @@
+*{
+    margin: 0px;
+    
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: rgb(64, 64, 161); */
+    
+}
+
+.headercontent{
+    margin-top: 50px;
+}
+.headercontent1{
+    font-size: 45px;
+}
+
+.headercontent2{
+    font-size: 20px;
+    margin-left: 385px;
+    margin-top: 12px;
+}
+
+.deparmentsection{
+    margin-top: 8px;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.firstyear{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fisrtyear_container{
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    height: 70px;
+    width: 230px;
+    background-color:rgb(6, 190, 0);
+    border-radius: 20px;
+}
+/* .fisrtyear_container:hover{
+    background-color:rgb(6, 190, 0);
+} */
+
+
+
+.select{
+    
+    border: 3px solid #3498db;
+}
+
+.checkbox{
+    height: 30px;
+    width: 100px;
+    border: 3px solid #3498db;
+    margin-left:40px ;
+}
+
+
+.form{
+    margin-left: 550px;
+    margin-top: 90px;
+}
+
+.submit{
+    height: 30px;
+    width: 100px;
+    border: 3px solid #3498db;
+}
+
+.fileupload{
+    height: 180px;
+    width: 250px;
+    background-color: rgb(6, 190, 0);
+    position: absolute;
+    left: 76pc;
+    top: 320px;
+    border-radius: 10px 20px 10px 60px;
+    display: flex;
+    align-items: center;   
+}
+
+/* .fileupload:hover{
+  background-color:rgb(186, 150, 102);
+
+} */
+
+.Upload{
+    width: 60px;
+    height: 22px;
+   color: rgb(9, 11, 9);
+    background-color:  rgb(173, 158, 138);;
+    border-radius: 5px;
+    border:   1px;
+}
+
+
+.fileupload_upload{
+    background-color: rgb(238, 255, 0); 
+    width: 70px;
+
+    margin-left: 130px;
+    margin-top: -60px;
+}
+#excelFile{
+    margin-top: -40px;
+
+}
+
+
+/* .fileupload:hover .Upload{
+    
+   color: white;
+    background-color:  rgb(85, 64, 203);;   
+} */
+
+.tabledisplaynone{
+    display: none;
+}
+
+form{
+    margin-left: 40px;
+   display: flex;
+   gap: 25px;
+   flex-direction: column;
+}
+.fileuploadcontainer h3{
+    font-size: 23px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #a3aee9;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(95, 94, 105, 0.2);
+    z-index: 1;
+    max-height: 150px; /* Set a maximum height for the dropdown */
+    overflow-y: auto; /* Add a scrollbar when the content exceeds the maximum height */
+}
+
+
+
+
+
+/* Style for the checkbox labels */
+.checkbox-label {
+    display: block;
+    padding: 0px 0px;
+    cursor: pointer;
+}
+
+/* Hover effect for the checkbox labels */
+/* .checkbox-label:hover {
+    background-color: #3d2bca;
+} */
+
+.dropdown{
+  margin-top: 60px;
+  margin-left: 40pc;
+}
+
+.search-input {
+    width: 100%;
+    padding: 8px 12px;
+    box-sizing: border-box;
+}
+.messagetext{
+  
+ transform: translate(0 , -48px);
+    
+    margin-left: 850px;
+}
+
+.pin_submit{
+    height: 30px;
+    width: 60px;
+ transform: translate(0 , -40px);
+    background-color: rgb(6, 190, 0);
+    margin-left: 1020px;
+
+}
+.fa-solid{
+    font-size: 20px;
+}
+
+
+.lastday_absent_list{
+    position: absolute;
+    left: 70px;
+    top: 300px;
+}
+
+.absent_list_table{
+    border-collapse: collapse;
+    width: 240px;
+    border: 2px black solid;
+}
+
+#display_data_submit{
+    background-color: rgb(238, 255, 0);
+
+}
+
+.absent_list_table td{
+    text-align: center;
+   
+}
+.pinheader_absent_list_col1{
+    background-color: rgb(6, 190, 0);   
+}
+/* .pin_absent_list_col1{
+    background-color: rgb(57, 183, 57);
+}
+.pin_absent_list_col2{
+    background-color: rgb(57, 183, 57);
+} */
+
+.display_data {
+    border-radius: 10px 20px 10px 60px;
+    height: 180px;
+    width: 250px;
+    background-color: rgb(6, 190, 0);
+    position: absolute;
+    left: 76pc;
+    top: 600px;
+}
+
+/* .display_data:hover{
+    background-color: rgb(186, 150, 102);
+} */
+.display_data form{
+    padding-top: 30px;
+}
+
+.display_data form input{
+    width: 100px;
+}
+.display_data form button{
+    width: 100px;
+    margin-left: 100px;
+}
+.display_data_columns td{
+    width: 300px;
+    text-align: center;
+    
+}
+.display_data_columns{
+    margin-left: 50%;
+    
+}
+.export_button{
+    width: 150px;
+    margin-top: 50px;
+    
+
+}
+
+
+.footer{
+   background-color: rgb(6, 190, 0);
+   margin-top: 320px;
+   width: 100%;
+   height: 100px;
+    
+}
+
+
+.footeritems a{
+   color: white;
+   text-decoration: none;
+   font-weight: 300;
+   font-size: 8px;
+     
+ }
+ /* .footeritems a:hover{
+    color: rgb(106, 33, 224);
+    width: 110px;
+    height: 40px;
+    background-color: rgb(167, 186, 167);
+    border-radius: 10px;
+  text-align: center;
+  padding-top: 15px;
+      
+  } */
+ .footeritems{
+  padding-top: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   justify-content: center;
+      
+  }

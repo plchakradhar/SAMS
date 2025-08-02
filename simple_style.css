@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* box-sizing: border-box; */
+}
+/*nav bar header section*/
+            header{
+                position: fixed;
+                top: 0;
+                width: 100%;
+                
+                padding: 20px 100px;
+                height: auto;
+                display: flex;
+                justify-content: space-between;
+                z-index: 99;
+                /* backdrop-filter: blur(80px); */
+                background-color: #333232;
+            }
+            .logo{
+                font-size: 2em;
+                color:#fff;
+                user-select: none;
+                
+            }
+            .navbar a{
+                position: relative;
+                font-size: 1em;
+                color: rgb(218, 218, 199);
+                font-weight: 500;
+                margin-left:30px;
+
+            }
+            .navbar a:hover{
+                font-size: 1em;
+                font-weight: 400;
+                color: rgb(3, 250, 238);
+                margin-left:30px;
+
+            }
+            .navbar a::after{
+                content: '';
+                position: absolute;
+                left: 0;
+                bottom: -6px;
+                width: 100%;
+                height: 3px;
+                background: white;
+                border-radius: 5px;
+                transform-origin:right;
+                transform:scaleX(0);
+                transition: transform 0.3s
+            }
+
+            .navbar a:hover::after{
+                transform: scaleX(1);
+
+            }
+
+            .navbar .btnlogin{
+                color:1px solid #a1990a;
+                /* background-color:transparent; */
+                background-color: #06c7fc;
+                padding: 6px 16px;
+                border-radius: 5px;
+                /* border:2px solid #050000; */
+                cursor: pointer;
+                font-weight: 400;
+                font-size: 1em;
+                margin-left: 5px;
+                margin-right: 40px;
+
+            }
+            .navbar .btnlogin:hover{
+                background-color: rgb(249, 246, 246);
+                font-weight: 400;
+                font-family: "Your Font Name", sans-serif;
+                font-size: 1em;
+                color: rgb(253, 77, 8);
+                padding: 6px 16px;
+                border-radius: 5px;
+                border: solid 3px red;
+                transition: all 0.3s ease-out;
+            }
+/*nav bar header section*/
+
+
+
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin: 100px;
+    background-image: url('image1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #a64593;
+    width: auto;
+    min-height: 70vh;
+}
+/*index css*/
+                   
+
+/*login container*/
+
+.login-container form .error-msg{
+    margin:10px 0;
+   display: block;
+   background: rgb(220, 33, 20);
+   color:#fff;
+   border-radius: 5px;
+   font-size: 20px;
+   padding:10px;
+}
+.login-container {
+    color: #0b0000;/*loin,signup color*/
+    width: auto;/*400*/
+    height: auto;/*350*/
+    align-items: center;
+    background: transparent;
+    /*border: 0px solid rgb(209, 202, 202);
+    
+    background-color: rgba(225,225,2);
+    padding: 0px;
+    border-color: rgb(180, 125, 155);*/
+    border: 4px solid black;
+    backdrop-filter: blur(40px);
+    border-radius: 20px;
+    box-shadow: 0px 0px 800px rgb(40, 197, 218);
+    background-size: auto;
+    margin-left: 60%;
+}
+.login-container .p{
+    color: #0b0000;
+    font-size: medium;
+}
+.input-box {
+    align-items:center;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+    color: #5ff104;
+    margin-bottom: -25px;
+    padding: 5%;
+    width: 450px;
+}
+.input-box input::placeholder{
+    color: #010101;
+    left: 500px;
+}
+.input-box input::placeholder:hover {
+    color: rgb(255, 255, 255);  /* Set the hover color to black */
+    /* Adjust other styles if needed */
+    left: 500px;
+}
+
+input {
+    width: calc(70% - 30px); /* Adjusted width to accommodate the icon */
+    padding: 10px;
+    margin:7px 70px 3px 0px;/*top  right  botton left*/
+    position: relative;
+    box-sizing: border-box;
+    background-color: #ffffff;/*inout box color*/
+    /* background:transparent;
+    backdrop-filter: blur(100px); */
+    /* */
+    border-radius: 30px;
+    padding-left: 20px 4px 20px 20px; /* Added padding to the left for the icon */
+}
+input:hover{
+    color: #060606;
+    /* background-color: #ffffff; */
+    border: #05ef0d; 
+}
+.button {
+    background-color: #fcc900;
+    color: #ff00f7;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 50px;
+}
+h1{
+    color: #05ef0d;
+
+}
+
+/* login OR SIGNUP button*/
+.login-container  .btn{
+    font-size: 90%;
+    color: #010101;
+    font-weight:530;
+    width: 70px;
+    height: 30px;
+    background-color: #be8989;
+    border:2px solid #020202;
+    margin-top: 5%;
+    margin-bottom: 2%;
+    border-radius: 10%;
+    box-sizing: content-box;
+}
+.login-container .btn:hover {
+    background-color: #c7b9b9;  /* Background color on hover */
+    color: black;  /* Text color on hover */
+    border-color: black;  /* Border color on hover */
+    /* Add any other styles you want to apply on hover */
+}
+
+a {
+    font-weight: 600;
+    color: #7be97b;
+    align-items: center;
+    margin:100px 0px 100px 0px;
+}
+.icon {
+    position: absolute;
+    left: 385px;
+    top: 43%;
+    transform: translateY(-500%);
+    transform: translateX(-500%);
+    color: rgba(3, 3, 3, 0.968);
+}
+.icon:hover{
+    color: #ff1803;
+}
+
+
+
+

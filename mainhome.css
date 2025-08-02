@@ -1,0 +1,213 @@
+
+
+*{
+    margin: 0px;
+    
+}
+
+.header{
+    display: flex;
+   justify-content: space-between;
+}
+.headercontent{
+    margin-top: 60px;
+}
+.headercontent1{
+    font-size: 45px;
+}
+.headercontent2{
+    font-size: 20px;
+    margin-left: 385px;
+    margin-top: 12px;
+}
+
+
+.project_aim_container
+{
+     margin-top: 0px;
+    height: 223px;
+    width: 1375px;
+    background-color: aqua;
+    margin-left: 100px;
+    border-radius: 10px;
+}
+
+
+.marquee2{
+   
+    
+   /* background-color: rgb(170, 53, 53); */
+    margin-left: 200px;
+  
+}
+.projectname {
+    max-width: 600px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 370px;
+    margin-top: 50px;
+}
+.projectlogo img{
+    position: absolute;
+    top:235px;
+    left: 30px;
+    width: 250px;
+    height: 250px;
+    border-radius: 100%;
+
+}
+.projectname span{
+    margin-top: -50px;
+    font-size: 150px;
+}
+.letter2{
+    color: rgb(77, 187, 22);
+}
+.letter2{
+    color: blue;
+}
+.letter3{
+    color: rgb(59, 154, 186);
+}
+.letter4{
+    color: rgb(188, 35, 139);
+}
+.deparmentsection{
+    margin-top: 8px;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.loginbutton{
+    
+    margin-left: 1160px;
+   position: absolute;
+   margin-top: -140px;
+}
+.loginbutton button{
+    background-color: green;
+   width: 120px;
+   height: 50px;
+   border-radius: 8px;
+   border: none;
+}
+.loginbutton button a{
+    font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+   font-size: 15px;
+   text-decoration: none;
+   color: white;
+ }
+
+.deparmentscontainer{
+    /* background-color: beige; */
+    margin-top: 50px;
+   
+}
+
+
+.deparments{
+    margin-left: 200px;
+    margin-right: 200px;
+    display: flex;
+    /* background-color: blueviolet; */
+    margin-top: 70px;
+}
+
+.deparments img{
+   
+    width: 300px;
+    height: 300px;
+    margin-left: 40px;
+    border-radius: 15px;
+}
+.deparments .content{
+   
+   margin-left: 40px;
+   font-size: 20px;
+  text-align:justify;
+}
+.deparments h2{
+   
+   
+    font-size: 35px;
+   text-align:justify;
+ }
+.deparments .contentcolor p{
+    color: rgb(166, 13, 232);
+   
+ }
+ .departmentname{
+    padding-top: 10px;
+    padding-bottom: 35px;
+ }
+
+
+
+
+.aboutuscontainer{
+    margin-top: 150px;
+   
+  background-color: antiquewhite;
+}
+
+.aboutusheading {
+    padding-top: 40px;
+    text-align: center;
+}
+
+.profilecontainer{
+    /* background-color: rgb(135, 98, 50); */
+   
+  margin-left: 300px;
+    max-width: 1000px;
+   margin-top: 0px;
+    display: flex;
+   row-gap: 0px;
+    column-gap: 100px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+    justify-content: space-around;
+}
+
+.profiledatails h1{
+    font-size: 20px;
+    margin-left: 35px;
+}
+
+.profiledatails h2{
+   
+    margin-left: 20px;
+}
+.cards {
+    width: 200px;
+    height: 300px;
+    margin-top: 100px;
+}
+
+
+.cards img{
+   
+    width: 195px;
+    height: 230px;
+    border-radius: 15px;
+}
+
+/* .cards img:hover{
+   
+   display: none;
+}
+.cards img:hover+.profiledetails {
+    display: block;
+} */
+
+
+.footercontainer{
+   margin-top: 2px;
+    background-color: grey;
+    height: 100px;
+}
